@@ -1,0 +1,23 @@
+# ============================================================
+# Notiflyer - Webradio/Stream to Windows 10/11 Notification Bar
+# Ignore runtime-generated files; scripts and bookmarklets remain tracked
+# ============================================================
+
+# Runtime files generated locally (not to be committed)
+main/results.txt
+main/NotifyIconContents.txt
+main/NotifyIconContentsLog.txt
+main/windows_notification_daemon.lock
+
+# Backup and temporary files
+*.tmp
+*.bak
+
+# System files (Windows/macOS)
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# IDE/Editor folders (optional)
+.vscode/
+.idea/
